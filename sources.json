@@ -1,0 +1,46 @@
+{
+    "sites": [
+        {
+            "name": "1-心魔在线",
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+        },
+        {
+            "name": "2-高天流云",
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
+        },
+        {
+            "name": "3-Clun在线",
+            "url": "https://clun.top/box.json"
+        },
+        {
+            "name": "4-南风",
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+        },
+        {
+            "name": "5-香雅情",
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+        }
+    ],
+    "lives": [
+        {
+            "name": "心魔直播",
+            "type": 0,
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/live.txt"
+        },
+        {
+            "name": "央卫地-fanmingming",
+            "type": 0,
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u"
+        },
+        {
+            "name": "IPv6高清",
+            "type": 0,
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+        },
+        {
+            "name": "港澳台+咪咕-YanG",
+            "type": 0,
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
+        }
+    ]
+}
